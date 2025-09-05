@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.cabecalho{
+    display: flex;
+    justify-content: space-between;
+    height: 40px;
+    background-color: gray;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.cabecalho a{
+    color: white;
+    text-decoration: none;
+}
+
+.conteudo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.conteudo img {
+    height: 400px;
+    width: 400px;
+    margin-top: 200px;
+    margin-bottom: 200px;
+}
+
+.rodape{
+    text-align: center;
+    height: 40px;
+    background-color: gray;
+    color: white;
+    padding-top: 20px;
+}
+
+.conteudo_2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.conteudo_2 img {
+    height: 163px;
+    width: 245px;
+    margin-top: 200px;
+    margin-bottom: 200px;
+}
+
+@media (max-width:768px){
+    .cabecalho{
+        flex-direction: column;
+        height: 80px;
+        padding-top: 10px;
+        background-color: black;
+        padding-bottom: 10px;
+    }
+
+    .cabecalho a {
+        color: bisque;
+    }
+
+    h2 {
+        display: none;    
+    }
+}
+
+@media (max-width: 460px){
+    .conteudo{
+        flex-direction: column;
+        text-align: center;
+        margin-top: 300px;
+        margin-bottom: 300px;
+    }
+    .cabecalho{
+        background-color: rgb(8, 117, 168);
+    }
+
+    .conteudo img{
+        height: 200px;
+        width: 200px;
+    }
+
+    .cabecalho a{
+        color: peru;
+    }
+
+    .conteudo_2{
+        flex-direction: column;
+        text-align: center;
+        margin-top: 300px;
+        margin-bottom: 300px;
+    }
+
+    .conteudo_2 img{
+        height: 163px;
+        width: 245px;
+    }
+}
+
+@media (max-width: 375px){
+    .conteudo{
+        flex-direction: column;
+        text-align: center;
+        margin-top: 300px;
+        margin-bottom: 300px;
+    }
+    .cabecalho{
+        background-color: rgb(223, 184, 13);
+    }
+
+    .conteudo img{
+        height: 200px;
+        width: 200px;
+    }
+
+    .cabecalho a{
+        color: rgb(79, 5, 197);
+    }
+
+    .conteudo_2{
+        flex-direction: column;
+        text-align: center;
+        margin-top: 300px;
+        margin-bottom: 300px;
+    }
+
+    .conteudo_2 img{
+        height: 163px;
+        width: 245px;
+    }
+}
